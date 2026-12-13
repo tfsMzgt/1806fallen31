@@ -1,0 +1,157 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://tfsMzgt.github.io/1806fallen31/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Записка о совещании по вопросу вывезенных из Польши архивов (1921)",
+  "description": "Рукописный документ — отчёт участника совещания о вывезенных из Польши архивах (упом. т. Бродский, Главпрофобр, Р.С.Ф.С.Р., предварительный Рижский мирный договор). 6 листов.",
+  "viewingDirection": "left-to-right",
+  "viewingHint": "paged",
+  "metadata": [
+    { "label": "Название", "value": "Записка о совещании по вопросу вывезенных из Польши архивов" },
+    { "label": "Дата", "value": "9 июня 1921 г." },
+    { "label": "Тип документа", "value": "Рукописная записка / отчёт о совещании" },
+    { "label": "Язык", "value": "русский" },
+    { "label": "Количество листов", "value": "6 (л. 25–30)" }
+  ],
+  "sequences": [
+    {
+      "@id": "https://tfsMzgt.github.io/1806fallen31/sequence/normal",
+      "@type": "sc:Sequence",
+      "label": "Последовательность листов",
+      "canvases": [
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p25",
+          "@type": "sc:Canvas",
+          "label": "Л. 25",
+          "width": 1254,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p25",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-25.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1254,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p25"
+            }
+          ]
+        },
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p26",
+          "@type": "sc:Canvas",
+          "label": "Л. 26",
+          "width": 1248,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p26",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-26.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1248,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p26"
+            }
+          ]
+        },
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p27",
+          "@type": "sc:Canvas",
+          "label": "Л. 27",
+          "width": 1223,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p27",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-27.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1223,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p27"
+            }
+          ]
+        },
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p28",
+          "@type": "sc:Canvas",
+          "label": "Л. 28",
+          "width": 1281,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p28",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-28.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1281,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p28"
+            }
+          ]
+        },
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p29",
+          "@type": "sc:Canvas",
+          "label": "Л. 29",
+          "width": 1248,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p29",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-29.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1248,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p29"
+            }
+          ]
+        },
+        {
+          "@id": "https://tfsMzgt.github.io/1806fallen31/canvas/p30",
+          "@type": "sc:Canvas",
+          "label": "Л. 30",
+          "width": 1198,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://tfsMzgt.github.io/1806fallen31/annotation/p30",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://tfsMzgt.github.io/1806fallen31/page-30.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1198,
+                "height": 2048
+              },
+              "on": "https://tfsMzgt.github.io/1806fallen31/canvas/p30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
